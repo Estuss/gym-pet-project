@@ -1,0 +1,4 @@
+{
+    "editor.defaultFormatter": "ms-python.charliermarsh.ruff",
+    "editor.formatOnSave": true
+}
