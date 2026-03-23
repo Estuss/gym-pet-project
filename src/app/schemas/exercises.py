@@ -1,7 +1,9 @@
-from pydantic import BaseModel, Field
-from app.models.tables import BodyZone, WorkoutType
 from datetime import datetime
 from uuid import UUID
+
+from pydantic import BaseModel, Field
+
+from app.models.tables import BodyZone, WorkoutType
 
 
 class ExerciseInfoCreate(BaseModel):
